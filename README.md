@@ -2,7 +2,7 @@
 
 # Трейнер для Heroes III: Horn of the Abyss
 
-[Русский](#русский) · [English](#english) · [Скачать / Download](../../releases/latest) · [Лицензия / Licence](LICENSE.md)
+[Русский](#русский) · [English](#english) · [Скачать / Download](../../releases/latest) · [Nexus Mods](https://www.nexusmods.com/heroesofmightandmagiciii/mods/49) · [Лицензия / Licence](LICENSE.md)
 
 ## Русский
 
